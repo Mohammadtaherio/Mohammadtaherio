@@ -8,7 +8,7 @@ text{font-family:"Albert Sans","Segoe UI",Arial,sans-serif;text-anchor:middle}
 .come{animation:come 1.1s cubic-bezier(.16,1,.3,1) both}
 .float{animation:float 5s ease-in-out infinite alternate}
 .run{animation:run 90s linear infinite}
-@keyframes come{from{opacity:0;transform:translateY(26px)}}
+@keyframes come{from{transform:translateY(18px)}}
 @keyframes float{from{transform:translateY(-5px)}to{transform:translateY(6px)}}
 @keyframes run{to{transform:translateX(-1880px)}}
 @media (prefers-reduced-motion:reduce){.come,.float,.run{animation:none}}
